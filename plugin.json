@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "bank-recon",
+  "name": "银行流水大额入账测试",
+  "version": "0.1.0",
+  "kind": "tool",
+  "api_version": "1",
+  "protocol": "jsonrpc-stdio",
+  "entry": "python -m bank_recon_plugin",
+  "tools": [
+    "bank-recon"
+  ],
+  "skills": [
+    "bank-recon"
+  ],
+  "description": "从银行流水出发筛选大额收付，核对至银行存款明细账，输出未入账流水、账上未达与余额校验。",
+  "compatibility": {
+    "shell": ">=0.1.0",
+    "engine": ">=0.1.0",
+    "sdk": ">=1.0.0"
+  },
+  "permissions": {
+    "filesystem": {
+      "read": [
+        "project:input",
+        "project:workpapers"
+      ],
+      "write": [
+        "project:output",
+        "project:evidence"
+      ]
+    },
+    "network": {
+      "domains": []
+    },
+    "external_apps": [],
+    "shell": false
+  },
+  "resources": {
+    "timeout_sec": 120,
+    "memory_mb": 2048,
+    "concurrency": 1
+  }
+}

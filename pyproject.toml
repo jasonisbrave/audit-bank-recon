@@ -1,0 +1,10 @@
+[project]
+name = "audit-bank-recon"
+version = "0.1.0"
+description = "银行流水大额入账测试：从银行流水筛选大额收付，核对至银行存款明细账，输出未入账流水、账上未达与余额校验。"
+requires-python = ">=3.12"
+dependencies = ["pandas>=2.0", "openpyxl>=3.1"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+addopts = "-q"
