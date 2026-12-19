@@ -1,0 +1,30 @@
+[package]
+name = "bank-recon"
+version = "0.1.0"
+edition = "2021"
+description = "银行流水大额入账测试：从银行流水筛选大额收付，核对至银行存款明细账，输出未入账流水、账上未达与余额校验。"
+publish = false
+
+[lib]
+name = "bank_recon"
+path = "src/lib.rs"
+
+[[bin]]
+name = "bank-recon"
+path = "src/main.rs"
+
+[dependencies]
+calamine = { version = "0.40", features = ["dates"] }
+chrono = "0.4"
+csv = "1.4"
+encoding_rs = "0.8"
+rust_xlsxwriter = "0.106"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+sha2 = "0.10"
+
+[dev-dependencies]
+tempfile = "3"
+
+[profile.release]
+strip = true

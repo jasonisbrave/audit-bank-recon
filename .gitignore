@@ -1,6 +1,15 @@
+# Rust 构建产物
+rust/target/
+
+# Python 遗留缓存（若本机残留）
 __pycache__/
 *.py[cod]
 .pytest_cache/
 .venv/
+
+# 其他构建产物
 dist/
 build/
+
+# 样例输出
+examples/sample/output/

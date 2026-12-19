@@ -6,7 +6,7 @@
   "kind": "tool",
   "api_version": "1",
   "protocol": "jsonrpc-stdio",
-  "entry": "python -m bank_recon_plugin",
+  "entry": "rust\\target\\release\\bank-recon.exe",
   "tools": [
     "bank-recon"
   ],
